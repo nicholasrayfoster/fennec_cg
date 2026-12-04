@@ -8,7 +8,7 @@ import streamlit as st
 from openpyxl import load_workbook
 
 # ---- Settings ---------------------------------------------------------------
-TITLE = "Dynamic Center of Gravity Data Collection"
+TITLE = "Dynamic Center of Gravity - Data Collection"
 SHEET = "CG Locations"
 DONE_CELL, TOTAL_CELL = "B5", "C5"     # percentage = B5 / C5
 REFRESH_SECONDS = 60
