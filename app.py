@@ -9,7 +9,7 @@ from openpyxl import load_workbook
 
 # ---- Settings ---------------------------------------------------------------
 TITLE = "Dynamic Center of Gravity - Data Collection"
-SHEET = "CG Locations"
+SHEET = "Totals"
 DONE_CELL, TOTAL_CELL = "B5", "C5"     # percentage = B5 / C5
 REFRESH_SECONDS = 60
 TIMEZONE = "America/Chicago"
